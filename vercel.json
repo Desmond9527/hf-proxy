@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/(.*)",
+      "destination": "https://desmond9527-openlist.hf.space/$1"
+    }
+  ]
+}
